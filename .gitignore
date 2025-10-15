@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Données et artefacts (ne pas versionner)
+data/
+models/
+mlruns/
+
+# Environnements
+venv/
+.env
